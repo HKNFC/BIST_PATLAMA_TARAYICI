@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+tarama_sonuclari.csv
+*.egg-info/
+.env
